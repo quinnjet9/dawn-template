@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===== HEAD / META ===== -->
+  <!-- EDIT THIS: Change "Brand Name" to your actual business name throughout this file -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BRAND NAME — Premium quality, crafted for the everyday." />
+  <!-- EDIT THIS: Change the page title -->
+  <title>BRAND NAME</title>
+
+  <!-- Google Fonts: DM Sans — loaded from the internet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Shared stylesheet — controls all colours, fonts, layout -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== ANNOUNCEMENT BAR ===== -->
+  <!-- This slim black strip sits at the very top of the page -->
+  <!-- The × button dismisses it — it stays dismissed for the whole browser session -->
+  <div class="announcement-bar" id="announcementBar">
+    <!-- EDIT THIS: Change this promotional message -->
+    ✦ Free shipping on orders over $100 &nbsp;✦&nbsp; Use code <strong>WELCOME10</strong> for 10% off
+    <!-- Dismiss button -->
+    <button class="announcement-bar__close" onclick="dismissAnnouncement()" aria-label="Dismiss announcement">×</button>
+  </div>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <!-- Sticky nav bar — sticks to the top when you scroll -->
+  <header class="header" id="siteHeader">
+    <div class="header__inner">
+
+      <!-- Left: Logo / Brand name -->
+      <!-- EDIT THIS: Change "BRAND NAME" to your business name -->
+      <a href="index.html" class="header__logo">BRAND NAME</a>
+
+      <!-- Centre: Desktop navigation links -->
+      <nav class="header__nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- Right: Icons + mobile hamburger -->
+      <div style="display:flex;align-items:center;gap:8px;">
+
+        <!-- Icon buttons (search, account, cart) -->
+        <div class="header__icons">
+
+          <!-- Search icon -->
+          <button class="header__icon-btn header__icon-btn--search" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </button>
+
+          <!-- Account icon -->
+          <button class="header__icon-btn header__icon-btn--account" aria-label="Account">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+            </svg>
+          </button>
+
+          <!-- Cart icon with item count badge -->
+          <!-- EDIT THIS: Change the "2" to however many items are in the cart, or hide the badge if empty -->
+          <button class="header__icon-btn" aria-label="Cart (2 items)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+            <span class="cart-badge">2</span>
+          </button>
+
+        </div>
+
+        <!-- Mobile hamburger button (only visible on small screens) -->
+        <button class="header__hamburger" id="hamburgerBtn" aria-label="Open menu" onclick="toggleDrawer()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE SIDE DRAWER ===== -->
+  <!-- Hidden off-screen — slides in when hamburger is clicked -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <nav class="mobile-drawer__nav">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <!-- Dark overlay behind the drawer -->
+  <div class="drawer-overlay" id="drawerOverlay" onclick="toggleDrawer()"></div>
+
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <!-- Full-height banner with image, dark overlay, and centred text -->
+    <section class="hero">
+      <!-- Background image — swap the URL to change the photo -->
+      <!-- EDIT THIS: Replace the URL to change the background photo -->
+      <div class="hero__bg"></div>
+      <!-- Dark overlay makes text readable over the image -->
+      <div class="hero__overlay"></div>
+      <!-- Centred hero text -->
+      <div class="hero__content">
+        <!-- Small eyebrow label above headline -->
+        <span class="hero__eyebrow">New Collection</span>
+        <!-- Main headline -->
+        <!-- EDIT THIS: Change this headline text -->
+        <h1 class="hero__headline">Crafted for<br>the everyday</h1>
+        <!-- Call-to-action button -->
+        <a href="collection.html" class="btn btn--white btn--lg">Shop Now</a>
+      </div>
+    </section>
+
+
+    <!-- ===== FEATURED COLLECTIONS ===== -->
+    <!-- 3 collection cards side by side -->
+    <section class="section">
+      <div class="wrapper">
+        <h2 class="section-title">Shop by Collection</h2>
+        <div class="collections-grid">
+
+          <!-- EDIT THIS: Change image URLs, collection names, and links -->
+
+          <!-- Collection Card 1 -->
+          <a href="collection.html" class="collection-card">
+            <div class="collection-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80" alt="Women's Essentials" loading="lazy" />
+            </div>
+            <p class="collection-card__label">Women's Essentials</p>
+          </a>
+
+          <!-- Collection Card 2 -->
+          <a href="collection.html" class="collection-card">
+            <div class="collection-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?w=800&q=80" alt="Men's Edit" loading="lazy" />
+            </div>
+            <p class="collection-card__label">Men's Edit</p>
+          </a>
+
+          <!-- Collection Card 3 -->
+          <a href="collection.html" class="collection-card">
+            <div class="collection-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&q=80" alt="Accessories" loading="lazy" />
+            </div>
+            <p class="collection-card__label">Accessories</p>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== BEST SELLERS ===== -->
+    <!-- 4-column product grid — 8 products -->
+    <section class="section" style="padding-top: 0;">
+      <div class="wrapper">
+        <h2 class="section-title">Best Sellers</h2>
+        <div class="product-grid">
+
+          <!-- ——————————————————
+               HOW TO EDIT PRODUCT CARDS:
+               1. Change the img src URLs to your own product photos
+               2. Change product names and prices
+               3. Remove badge if not New or Sale
+               4. For sale items, use the price--sale and price--original classes
+          —————————————————— -->
+
+          <!-- Product 1: New item -->
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__img"
+                   src="https://images.unsplash.com/photo-1544441893-675973e31985?w=600&q=80"
+                   alt="Relaxed Linen Shirt" loading="lazy" />
+              <!-- Hover image — shows on mouse-over -->
+              <img class="product-card__img--hover"
+                   src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600&q=80"
+                   alt="Relaxed Linen Shirt — alternate view" loading="lazy" />
+              <!-- Badge: "New" or "Sale" -->
+              <span class="product-card__badge">New</span>
+              <!-- Quick Add button — slides up on hover -->
+              <button class="product-card__quick-add">Quick Add</button>
+            </div>
+            <p class="product-card__name">Relaxed Linen Shirt</p>
+            <div class="product-card__price">$89.00</div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__img"
+                   src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80"
+                   alt="Wide-Leg Trousers" loading="lazy" />
+              <img class="product-card__img--hover"
+                   src="https://images.unsplash.com/photo-1594938298603-c8148c4b2f8e?w=600&q=80"
+                   alt="Wide-Leg Trousers — alternate view" loading="lazy" />
+              <button class="product-card__quick-add">Quick Add</button>
+            </div>
+            <p class="product-card__name">Wide-Leg Trousers</p>
+            <div class="product-card__price">$145.00</div>
+          </div>
+
+          <!-- Product 3: Sale item -->
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__img"
+                   src="https://images.unsplash.com/photo-1485231183945-fffde7cc051e?w=600&q=80"
+                   alt="Merino Knit Jumper" loading="lazy" />
+              <img class="product-card__img--hover"
+                   src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80"
+                   alt="Merino Knit Jumper — alternate view" loading="lazy" />
+              <!-- Sale badge (red) -->
+              <span class="product-card__badge product-card__badge--sale">Sale</span>
+              <button class="product-card__quick-add">Quick Add</button>
+            </div>
+            <p class="product-card__name">Merino Knit Jumper</p>
+            <!-- Sale price: show strikethrough original + red sale price -->
+            <div class="product-card__price">
+              <span class="product-card__price--original">$210.00</span>
+              <span class="product-card__price--sale">$147.00</span>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__img"
+                   src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&q=80"
+                   alt="Woven Tote Bag" loading="lazy" />
+              <img class="product-card__img--hover"
+                   src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80"
+                   alt="Woven Tote Bag — alternate view" loading="lazy" />
+              <span class="product-card__badge">New</span>
+              <button class="product-card__quick-add">Quick Add</button>
+            </div>
+            <p class="product-card__name">Woven Tote Bag</p>
+            <div class="product-card__price">$120.00</div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__img"
+                   src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80"
+                   alt="Leather Minimalist Wallet" loading="lazy" />
+              <img class="product-card__img--hover"
+                   src="https://images.unsplash.com/photo-1564594985645-4427056e22e2?w=600&q=80"
+                   alt="Leather Minimalist Wallet — alternate view" loading="lazy" />
+              <button class="product-card__quick-add">Quick Add</button>
+            </div>
+            <p class="product-card__name">Leather Minimalist Wallet</p>
+            <div class="product-card__price">$65.00</div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__img"
+                   src="https://images.unsplash.com/photo-1516762689617-e1cffcef479d?w=600&q=80"
+                   alt="Silk Slip Dress" loading="lazy" />
+              <img class="product-card__img--hover"
+                   src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=600&q=80"
+                   alt="Silk Slip Dress — alternate view" loading="lazy" />
+              <button class="product-card__quick-add">Quick Add</button>
+            </div>
+            <p class="product-card__name">Silk Slip Dress</p>
+            <div class="product-card__price">$195.00</div>
+          </div>
+
+          <!-- Product 7: Sale -->
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__img"
+                   src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80"
+                   alt="Minimal Runner Sneakers" loading="lazy" />
+              <img class="product-card__img--hover"
+                   src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80"
+                   alt="Minimal Runner Sneakers — alternate view" loading="lazy" />
+              <span class="product-card__badge product-card__badge--sale">Sale</span>
+              <button class="product-card__quick-add">Quick Add</button>
+            </div>
+            <p class="product-card__name">Minimal Runner Sneakers</p>
+            <div class="product-card__price">
+              <span class="product-card__price--original">$280.00</span>
+              <span class="product-card__price--sale">$196.00</span>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product-card">
+            <div class="product-card__image-wrap">
+              <img class="product-card__img"
+                   src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80"
+                   alt="Classic Field Watch" loading="lazy" />
+              <img class="product-card__img--hover"
+                   src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600&q=80"
+                   alt="Classic Field Watch — alternate view" loading="lazy" />
+              <span class="product-card__badge">New</span>
+              <button class="product-card__quick-add">Quick Add</button>
+            </div>
+            <p class="product-card__name">Classic Field Watch</p>
+            <div class="product-card__price">$395.00</div>
+          </div>
+
+        </div><!-- /product-grid -->
+      </div>
+    </section>
+
+
+    <!-- ===== BRAND / STORY STRIP ===== -->
+    <!-- 50/50 split: image left, text right -->
+    <section class="story-strip">
+
+      <!-- Left: Large image -->
+      <!-- EDIT THIS: Change the image URL to your own brand/lifestyle photo -->
+      <div class="story-strip__image">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1000&q=80" alt="Our story" loading="lazy" />
+      </div>
+
+      <!-- Right: Text content -->
+      <div class="story-strip__content">
+        <span class="eyebrow">Our Story</span>
+        <!-- EDIT THIS: Change this headline -->
+        <h2 class="story-strip__headline">Made with<br>intention</h2>
+        <!-- EDIT THIS: Change this paragraph text -->
+        <p class="story-strip__body">
+          We started with a simple belief: that everyday objects should be made to last.
+          Each piece in our collection is thoughtfully designed, responsibly sourced, and
+          built to earn a permanent place in your wardrobe.
+        </p>
+        <p class="story-strip__body">
+          No fast fashion. No compromise. Just well-made things, made to be worn.
+        </p>
+        <a href="about.html" class="text-link">Learn more →</a>
+      </div>
+
+    </section>
+
+
+    <!-- ===== NEWSLETTER SECTION ===== -->
+    <!-- Email sign-up — grey background, centred -->
+    <section class="newsletter">
+      <!-- EDIT THIS: Change the headline and subtext -->
+      <h2 class="newsletter__headline">Join the community</h2>
+      <p class="newsletter__subtext">Get early access, exclusive offers, and stories from behind the scenes.</p>
+
+      <!-- Email form — the button doesn't submit anywhere by default, you'd wire it up to Mailchimp, Klaviyo, etc. -->
+      <form class="newsletter__form" onsubmit="handleNewsletterSubmit(event)">
+        <input
+          class="newsletter__input"
+          type="email"
+          placeholder="Your email address"
+          aria-label="Email address"
+          required
+        />
+        <button type="submit" class="newsletter__btn">Subscribe</button>
+      </form>
+    </section>
+
+  </main><!-- /main -->
+
+
+  <!-- ===== FOOTER ===== -->
+  <!-- Dark background, 4 columns: Brand | Shop | Help | About -->
+  <footer class="footer">
+    <div class="footer__grid">
+
+      <!-- Column 1: Brand identity -->
+      <div>
+        <!-- EDIT THIS: Change brand name and tagline -->
+        <p class="footer__brand-name">Brand Name</p>
+        <p class="footer__tagline">Premium quality, crafted for the everyday. No shortcuts, no compromise.</p>
+        <!-- Social icons: Instagram, Facebook, TikTok -->
+        <div class="footer__socials">
+
+          <!-- Instagram -->
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+
+          <!-- Facebook -->
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+
+          <!-- TikTok -->
+          <a href="#" class="footer__social-link" aria-label="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/>
+            </svg>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Column 2: Shop links -->
+      <!-- EDIT THIS: Change these links to your actual pages -->
+      <div>
+        <p class="footer__col-heading">Shop</p>
+        <ul class="footer__links">
+          <li><a href="collection.html">All Products</a></li>
+          <li><a href="collection.html">New Arrivals</a></li>
+          <li><a href="collection.html">Best Sellers</a></li>
+          <li><a href="collection.html">Sale</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Help links -->
+      <div>
+        <p class="footer__col-heading">Help</p>
+        <ul class="footer__links">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: About links -->
+      <div>
+        <p class="footer__col-heading">About</p>
+        <ul class="footer__links">
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+
+    </div><!-- /footer__grid -->
+
+    <!-- Footer bottom bar -->
+    <div class="footer__bottom">
+      <!-- EDIT THIS: Change the year and brand name -->
+      <span>© 2025 Brand Name. All rights reserved.</span>
+      <div class="footer__bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <!-- All interactive behaviour is here — hamburger menu, announcement bar dismiss, etc. -->
+  <script>
+
+    // ============================================================
+    // ANNOUNCEMENT BAR — Dismiss and remember it's dismissed
+    // Uses sessionStorage so it stays dismissed until the tab is closed
+    // ============================================================
+    function dismissAnnouncement() {
+      const bar = document.getElementById('announcementBar');
+      if (bar) {
+        bar.style.display = 'none';
+        // Remember user dismissed it (for this browser session only)
+        sessionStorage.setItem('announcementDismissed', 'true');
+      }
+    }
+
+    // Check if already dismissed when page loads
+    document.addEventListener('DOMContentLoaded', function () {
+      if (sessionStorage.getItem('announcementDismissed') === 'true') {
+        const bar = document.getElementById('announcementBar');
+        if (bar) bar.style.display = 'none';
+      }
+    });
+
+
+    // ============================================================
+    // MOBILE DRAWER — Hamburger menu open/close
+    // ============================================================
+    function toggleDrawer() {
+      const drawer  = document.getElementById('mobileDrawer');
+      const overlay = document.getElementById('drawerOverlay');
+      const burger  = document.getElementById('hamburgerBtn');
+
+      const isOpen = drawer.classList.contains('is-open');
+
+      if (isOpen) {
+        // Close
+        drawer.classList.remove('is-open');
+        overlay.classList.remove('is-visible');
+        burger.classList.remove('is-open');
+        document.body.style.overflow = ''; // Re-enable page scroll
+      } else {
+        // Open
+        drawer.classList.add('is-open');
+        overlay.classList.add('is-visible');
+        burger.classList.add('is-open');
+        document.body.style.overflow = 'hidden'; // Prevent page scrolling behind drawer
+      }
+    }
+
+
+    // ============================================================
+    // NEWSLETTER FORM — Prevent default form submission
+    // Wire this up to your email provider (Mailchimp, Klaviyo, etc.)
+    // ============================================================
+    function handleNewsletterSubmit(e) {
+      e.preventDefault(); // Stop the page reloading
+      const input = e.target.querySelector('input[type="email"]');
+      const email = input.value;
+
+      // EDIT THIS: Replace this alert with your actual email sign-up logic
+      alert('Thanks for subscribing! We\'ll be in touch at ' + email);
+      input.value = ''; // Clear the input
+    }
+
+  </script>
+
+</body>
+</html>

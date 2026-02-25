@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===== HEAD / META ===== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Our Story — BRAND NAME" />
+  <!-- EDIT THIS: Change the page title -->
+  <title>About Us — BRAND NAME</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Shared stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== ANNOUNCEMENT BAR ===== -->
+  <div class="announcement-bar" id="announcementBar">
+    ✦ Free shipping on orders over $100 &nbsp;✦&nbsp; Use code <strong>WELCOME10</strong> for 10% off
+    <button class="announcement-bar__close" onclick="dismissAnnouncement()" aria-label="Dismiss">×</button>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="siteHeader">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">BRAND NAME</a>
+      <nav class="header__nav">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <!-- "active" underlines the current page -->
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <div class="header__icons">
+          <button class="header__icon-btn header__icon-btn--search" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </button>
+          <button class="header__icon-btn header__icon-btn--account" aria-label="Account">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+            </svg>
+          </button>
+          <button class="header__icon-btn" aria-label="Cart">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+            <span class="cart-badge">2</span>
+          </button>
+        </div>
+        <button class="header__hamburger" id="hamburgerBtn" aria-label="Open menu" onclick="toggleDrawer()">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE DRAWER ===== -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <nav class="mobile-drawer__nav">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay" onclick="toggleDrawer()"></div>
+
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+
+    <!-- ===== PAGE HERO IMAGE ===== -->
+    <!-- Full-width image, no text — just a visual opener -->
+    <!-- EDIT THIS: Change the background-image URL to your own photo -->
+    <div class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1600&q=80');">
+      <div class="page-hero__overlay"></div>
+    </div>
+
+
+    <!-- ===== OUR STORY ===== -->
+    <!-- Centred text block, max-width 760px -->
+    <section class="section">
+      <div class="wrapper">
+        <div class="about-story">
+          <span class="eyebrow">Our Story</span>
+          <!-- EDIT THIS: Change this headline -->
+          <h1 class="about-story__headline">We believe in making things that last</h1>
+          <!-- EDIT THIS: Change these paragraphs to your own brand story -->
+          <p class="about-story__body">
+            Founded in 2019, we set out with a single mission: to create clothing and accessories
+            that respect the people who wear them and the planet we all share. We were tired of the
+            endless cycle of trend-chasing and throwaway fashion — so we decided to do something different.
+          </p>
+          <p class="about-story__body">
+            Every piece in our collection starts with a question: will this still feel good to wear in
+            five years? If the answer is yes, we make it. If not, we go back to the drawing board.
+            It's a slow process, and we're proud of that.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== VALUES SECTION ===== -->
+    <!-- 3 icon cards in a row -->
+    <section class="section" style="background-color: var(--bg-secondary); padding: 80px 0;">
+      <div class="wrapper">
+        <h2 class="section-title" style="text-align:center; margin-bottom: 56px;">What we stand for</h2>
+        <div class="values-grid">
+
+          <!-- EDIT THIS: Change icons, titles, and body text to match your brand values -->
+
+          <!-- Value 1 -->
+          <div class="value-card">
+            <!-- Leaf icon — represents sustainability -->
+            <div class="value-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="48" height="48">
+                <path d="M17 8C8 10 5.9 16.17 3.82 19.93c-.55 1.01 .08 2.07 1.18 2.07 5.65 0 10.78-4.21 11.4-9.97l.4-3.97"/>
+                <path d="M10.13 10.4c1.01-1.5 2.07-2.8 3.64-3.4"/>
+              </svg>
+            </div>
+            <h3 class="value-card__title">Responsibly Made</h3>
+            <p class="value-card__body">
+              We source sustainably, pay fair wages, and use materials
+              certified to the highest environmental standards.
+            </p>
+          </div>
+
+          <!-- Value 2 -->
+          <div class="value-card">
+            <!-- Star icon — represents quality -->
+            <div class="value-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="48" height="48">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <h3 class="value-card__title">Uncompromising Quality</h3>
+            <p class="value-card__body">
+              Every stitch, seam, and finish is held to exacting standards.
+              We test our products extensively before they ever reach you.
+            </p>
+          </div>
+
+          <!-- Value 3 -->
+          <div class="value-card">
+            <!-- Heart icon — represents community -->
+            <div class="value-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="48" height="48">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h3 class="value-card__title">Built for Community</h3>
+            <p class="value-card__body">
+              We listen to our customers, act on feedback, and share
+              proceeds with causes our community cares about.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== TEAM SECTION ===== -->
+    <!-- 3 team member cards -->
+    <section class="section">
+      <div class="wrapper">
+        <h2 class="section-title">The team</h2>
+        <div class="team-grid">
+
+          <!-- EDIT THIS: Change photos, names, and titles for your actual team -->
+
+          <!-- Team Member 1 -->
+          <div class="team-card">
+            <div class="team-card__image-wrap">
+              <!-- EDIT THIS: Replace with a real team photo URL -->
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=600&q=80" alt="Alex Chen — Founder & Creative Director" loading="lazy" />
+            </div>
+            <p class="team-card__name">Alex Chen</p>
+            <p class="team-card__title">Founder & Creative Director</p>
+          </div>
+
+          <!-- Team Member 2 -->
+          <div class="team-card">
+            <div class="team-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=600&q=80" alt="James Parker — Head of Design" loading="lazy" />
+            </div>
+            <p class="team-card__name">James Parker</p>
+            <p class="team-card__title">Head of Design</p>
+          </div>
+
+          <!-- Team Member 3 -->
+          <div class="team-card">
+            <div class="team-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=600&q=80" alt="Maya Williams — Head of Sustainability" loading="lazy" />
+            </div>
+            <p class="team-card__name">Maya Williams</p>
+            <p class="team-card__title">Head of Sustainability</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== CTA BANNER ===== -->
+    <!-- Closing call-to-action to push people to shop -->
+    <section class="cta-banner">
+      <!-- EDIT THIS: Change this headline and button text -->
+      <h2 class="cta-banner__headline">Ready to explore the collection?</h2>
+      <a href="collection.html" class="btn btn--lg">Shop Now</a>
+    </section>
+
+  </main>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <p class="footer__brand-name">Brand Name</p>
+        <p class="footer__tagline">Premium quality, crafted for the everyday. No shortcuts, no compromise.</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__col-heading">Shop</p>
+        <ul class="footer__links">
+          <li><a href="collection.html">All Products</a></li>
+          <li><a href="collection.html">New Arrivals</a></li>
+          <li><a href="collection.html">Best Sellers</a></li>
+          <li><a href="collection.html">Sale</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__col-heading">Help</p>
+        <ul class="footer__links">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__col-heading">About</p>
+        <ul class="footer__links">
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 Brand Name. All rights reserved.</span>
+      <div class="footer__bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    function dismissAnnouncement() {
+      const bar = document.getElementById('announcementBar');
+      if (bar) { bar.style.display = 'none'; sessionStorage.setItem('announcementDismissed', 'true'); }
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+      if (sessionStorage.getItem('announcementDismissed') === 'true') {
+        const bar = document.getElementById('announcementBar');
+        if (bar) bar.style.display = 'none';
+      }
+    });
+    function toggleDrawer() {
+      const drawer = document.getElementById('mobileDrawer');
+      const overlay = document.getElementById('drawerOverlay');
+      const burger = document.getElementById('hamburgerBtn');
+      const isOpen = drawer.classList.contains('is-open');
+      if (isOpen) {
+        drawer.classList.remove('is-open'); overlay.classList.remove('is-visible');
+        burger.classList.remove('is-open'); document.body.style.overflow = '';
+      } else {
+        drawer.classList.add('is-open'); overlay.classList.add('is-visible');
+        burger.classList.add('is-open'); document.body.style.overflow = 'hidden';
+      }
+    }
+  </script>
+
+</body>
+</html>
